@@ -1,14 +1,15 @@
 <div align="center">
   <img src="https://files.catbox.moe/jspq8w.png" width="750" alt="DarkVisionOA Logo" />
 
-  <h2>A MODDING FRAMEWORK FOR DISCORD PHOENIX</h2>
+  <h2>THE CUTEST CLIENT MODIFICATION FOR DISCORD PHOENIX</h2>
   <h2>CURRENT VERSION: DEV1.1.0</h2>
 </div>
 
 
+
 <div align="center">
   <p>
-    <sub>/ˈdɑːrkˈvɪʒən oʊpən ʌsɑr/ &nbsp;(dark-vi-zhun o-pen as-are)</sub>
+    <sub>/ˈdɑːrk ˈfiːnɪks/ &nbsp;(dark-fee-niks)</sub>
   </p>
 
   <a href="https://choosealicense.com/licenses/agpl-3.0/">
