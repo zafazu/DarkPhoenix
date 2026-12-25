@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://files.catbox.moe/4oba36.png" width="750" alt="DarkVisionOA Logo" />
+  <img src="https://files.catbox.moe/jspq8w.png" width="750" alt="DarkVisionOA Logo" />
 
   <h2>A MODDING FRAMEWORK FOR DISCORD PHOENIX</h2>
   <h2>CURRENT VERSION: DEV1.1.0</h2>
