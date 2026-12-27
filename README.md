@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://i.imgur.com/SiERpe6.png" width="750" alt="DarkVisionOA Logo" />
+  <img src="https://i.imgur.com/JMfkUG8.png" width="750" alt="DarkVisionOA Logo" />
 
   <h2>THE CUTEST CLIENT MODIFICATION FOR DISCORD PHOENIX</h2>
   <h2>CURRENT VERSION: DEV1.1.0</h2>
